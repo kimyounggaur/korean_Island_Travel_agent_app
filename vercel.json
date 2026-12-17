@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    { "source": "/mcp", "destination": "/api/mcp" }
+  ],
+  "crons": [
+    { "path": "/api/cron/daily", "schedule": "0 14 * * *" },
+    { "path": "/api/cron/weekend-check", "schedule": "0 6 * * 5" }
+  ],
+  "functions": {
+    "api/**/*.js": { "maxDuration": 60 }
+  }
+}

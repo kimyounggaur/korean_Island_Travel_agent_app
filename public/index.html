@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>한국 섬 여행 에이전트 v0.1</title>
+<style>
+  body { font-family: -apple-system, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; max-width: 640px; margin: 40px auto; padding: 0 20px; line-height: 1.7; color: #1d2733; }
+  h1 { font-size: 1.5rem; } h2 { font-size: 1.1rem; margin-top: 2rem; }
+  code { background: #eef3f7; padding: 2px 6px; border-radius: 4px; }
+  .note { background: #f6f8fa; border-left: 4px solid #3b82a0; padding: 10px 14px; }
+</style>
+</head>
+<body>
+<h1>한국 섬 여행 에이전트 v0.1</h1>
+<p>섬에 가는 배가 뜰지 판단을 돕는 AI용 도구 묶음이에요. 공공 자료(한국해양교통안전공단, 기상청)를 읽기만 하고, 예약은 하지 않아요.</p>
+
+<h2>Claude에 붙이는 법</h2>
+<ol>
+  <li>Claude 설정의 커넥터에서 <b>사용자 지정 커넥터 추가</b>를 고릅니다.</li>
+  <li>주소에 이 사이트 주소 뒤에 <code>/mcp</code>를 붙여 넣습니다.</li>
+  <li>로그인 방식은 넣지 않습니다(v1은 로그인 없음).</li>
+</ol>
+
+<h2>도구</h2>
+<ul>
+  <li><b>find_island</b> 섬 찾기 (v1 섬 대장: 인천 197곳)</li>
+  <li><b>get_island</b> 섬 정보와 접근 등급</li>
+  <li><b>get_ferry_schedule</b> 배편 조회</li>
+  <li><b>get_sailing_status</b> 오늘·어제 운항 상태</li>
+  <li><b>get_sailing_outlook</b> 최대 10일 운항 전망</li>
+  <li><b>assess_departure</b> 출발 판단 (가는 편·오는 편)</li>
+</ul>
+
+<p class="note">판단은 "가능성 높음, 불확실, 가능성 낮음, 판단 불가" 네 단계로만 말해요. 확정이 아니므로 출발 전날 오후 공단 내일의 운항예보, 당일 아침 공단 운항상태와 선사 안내로 꼭 다시 확인하세요.</p>
+
+<h2>출처</h2>
+<p>한국해양교통안전공단 여객선 운항상태·운항 스케줄·내일의 운항예보·운항노선 정보, 기상청 중기예보·단기예보·기상특보 조회서비스(공공데이터포털), 인천광역시 섬포털 섬 목록.</p>
+</body>
+</html>

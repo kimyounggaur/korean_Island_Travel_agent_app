@@ -1,0 +1,12 @@
+{
+  "name": "island-travel-agent",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "한국 섬 여행 에이전트 v1: 출발 판단 도구 묶음 (MCP 서버)",
+  "engines": { "node": "22.x" },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "build:registry": "python3 -I scripts/build_registry.py"
+  }
+}
